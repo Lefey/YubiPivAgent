@@ -1,0 +1,385 @@
+<root><resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>2.0</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+<data name="Access" xml:space="preserve"><value>Доступ…</value></data>
+<data name="Activity" xml:space="preserve"><value>Журнал</value></data>
+<data name="Add_key" xml:space="preserve"><value>Добавить</value></data>
+<data name="Agent" xml:space="preserve"><value>Агент</value></data>
+<data name="Agent_paused" xml:space="preserve"><value>Ⅱ  Агент на паузе</value></data>
+<data name="All_states" xml:space="preserve"><value>Все состояния</value></data>
+<data name="Attempt_count_unavailable" xml:space="preserve"><value>Число попыток неизвестно.</value></data>
+<data name="Attempts_remaining" xml:space="preserve"><value>Осталось попыток: </value></data>
+<data name="Auto_decline_in" xml:space="preserve"><value>Автоматический отказ через </value></data>
+<data name="Automatic_access" xml:space="preserve"><value>Автоматический доступ</value></data>
+<data name="Available" xml:space="preserve"><value>Доступен</value></data>
+<data name="Backup_verified_You_can_import_the_key_again" xml:space="preserve"><value>Резервная копия проверена. Ключ можно добавить заново.
+</value></data>
+<data name="Cancel" xml:space="preserve"><value>Отмена</value></data>
+<data name="Cancel_2" xml:space="preserve"><value>Отмена</value></data>
+<data name="Cancelled" xml:space="preserve"><value>Отменено</value></data>
+<data name="Cannot_verify_EXE_publisher" xml:space="preserve"><value>Издателя EXE проверить нельзя</value></data>
+<data name="Card_configuration_changed" xml:space="preserve"><value>Изменился состав карт</value></data>
+<data name="Card_connected" xml:space="preserve"><value>Карта подключена</value></data>
+<data name="Card_removed" xml:space="preserve"><value>Карта извлечена</value></data>
+<data name="Channel_and_app" xml:space="preserve"><value>Канал и приложение</value></data>
+<data name="Channel_or_app_denied" xml:space="preserve"><value>Канал или приложение запрещены</value></data>
+<data name="Check_the_source_before_signing" xml:space="preserve"><value>Проверьте источник запроса перед подписанием.</value></data>
+<data name="Claimed_by_the_client_not_verified" xml:space="preserve"><value>Заявлено клиентом, не проверено</value></data>
+<data name="Clear" xml:space="preserve"><value>Очистить</value></data>
+<data name="Client_claim_unverified" xml:space="preserve"><value>Заявлено клиентом, не проверено: </value></data>
+<data name="Confirm_every_signature" xml:space="preserve"><value>Подтверждение каждой подписи</value></data>
+<data name="Confirm_in_Windows_Hello" xml:space="preserve"><value>Подтвердите в окне Windows Hello</value></data>
+<data name="Connect_a_YubiKey_or_add_a_key_file" xml:space="preserve"><value>Подключите YubiKey или добавьте ключ из файла.</value></data>
+<data name="connected" xml:space="preserve"><value> подключено</value></data>
+<data name="Connections" xml:space="preserve"><value>Подключения</value></data>
+<data name="Copied" xml:space="preserve"><value>Скопировано</value></data>
+<data name="Copy" xml:space="preserve"><value>Копировать</value></data>
+<data name="Copy_2" xml:space="preserve"><value>Копировать ▾</value></data>
+<data name="Date_and_time" xml:space="preserve"><value>Дата и время</value></data>
+<data name="Decline" xml:space="preserve"><value>Отклонить</value></data>
+<data name="Delete" xml:space="preserve"><value>Удалить «</value></data>
+<data name="Delete_0_log_entries" xml:space="preserve"><value>Удалить {0} событий журнала?</value></data>
+<data name="Delete_2" xml:space="preserve"><value>Удалить</value></data>
+<data name="Delete_key" xml:space="preserve"><value>Удалить ключ</value></data>
+<data name="Deleted_from_agent" xml:space="preserve"><value>Удалён из агента</value></data>
+<data name="Disconnected" xml:space="preserve"><value>Сеанс отключён</value></data>
+<data name="Disconnected_2" xml:space="preserve"><value>Нет устройства</value></data>
+<data name="Each_signature_needs_approval_Session_keys_stay_" xml:space="preserve"><value>Каждая подпись требует подтверждения. Сеансовый ключ остаётся в памяти до блокировки.</value></data>
+<data name="Enter_the_key_name" xml:space="preserve"><value>Введите имя ключа</value></data>
+<data name="Entering_sleep" xml:space="preserve"><value>Переход в сон</value></data>
+<data name="Event" xml:space="preserve"><value>Событие</value></data>
+<data name="EXE_publisher_has_not_been_verified" xml:space="preserve"><value>Издатель EXE пока не проверен.</value></data>
+<data name="EXE_publisher_unverified" xml:space="preserve"><value>Издатель EXE не проверен</value></data>
+<data name="EXE_signature_verified" xml:space="preserve"><value>Подпись EXE проверена</value></data>
+<data name="EXE_signature_verified_2" xml:space="preserve"><value> · цифровая подпись EXE проверена</value></data>
+<data name="Exit" xml:space="preserve"><value>Выход</value></data>
+<data name="Export" xml:space="preserve"><value>Экспорт</value></data>
+<data name="Export_first" xml:space="preserve"><value>Сначала экспортировать</value></data>
+<data name="File_outside_the_Windows_folder" xml:space="preserve"><value>Файл вне системной папки Windows. </value></data>
+<data name="File_passphrase" xml:space="preserve"><value>Пароль файла</value></data>
+<data name="For_key" xml:space="preserve"><value>Для ключа </value></data>
+<data name="General" xml:space="preserve"><value>Общие</value></data>
+<data name="Hidden" xml:space="preserve"><value>Не выдаётся</value></data>
+<data name="Hidden_from_clients" xml:space="preserve"><value>Не выдаётся клиентам</value></data>
+<data name="Idle_timeout" xml:space="preserve"><value>Истёк таймер простоя</value></data>
+<data name="If_the_window_is_hidden_check_the_taskbar" xml:space="preserve"><value>. Если окно не видно, проверьте панель задач.</value></data>
+<data name="If_unanswered_this_request_will_be_denied_in_0_s" xml:space="preserve"><value>Если не ответить, запрос будет отклонён через {0} с. Подписи не будет.</value></data>
+<data name="Incorrect_PIN" xml:space="preserve"><value>Неверный PIN</value></data>
+<data name="Incorrect_PIN_2" xml:space="preserve"><value>Неверный PIN. </value></data>
+<data name="Incorrect_PIN_remaining" xml:space="preserve"><value>Неверный PIN, осталось </value></data>
+<data name="Insert" xml:space="preserve"><value>Вставьте </value></data>
+<data name="Invalid_signature_flags" xml:space="preserve"><value>Неверные флаги подписи</value></data>
+<data name="Keep_days" xml:space="preserve"><value>Хранить, дней</value></data>
+<data name="Key" xml:space="preserve"><value>Ключ</value></data>
+<data name="Key_access" xml:space="preserve"><value>Доступ к ключу</value></data>
+<data name="Key_disabled" xml:space="preserve"><value>Ключ отключён</value></data>
+<data name="Key_enabled" xml:space="preserve"><value>Ключ включён</value></data>
+<data name="Key_imported" xml:space="preserve"><value>Ключ добавлен</value></data>
+<data name="Key_unavailable" xml:space="preserve"><value>Ключ недоступен</value></data>
+<data name="Last_attempt_Another_failure_locks_the_PIN_and_r" xml:space="preserve"><value>
+Последняя попытка. При ошибке PIN заблокируется и потребуется PUK.</value></data>
+<data name="listening" xml:space="preserve"><value>слушает</value></data>
+<data name="listening_2" xml:space="preserve"><value>● слушает</value></data>
+<data name="Locate_backup" xml:space="preserve"><value>Указать копию…</value></data>
+<data name="Lock" xml:space="preserve"><value>Блокировка</value></data>
+<data name="Lock_2" xml:space="preserve"><value>Заблокировать</value></data>
+<data name="Lock_all_keys" xml:space="preserve"><value>🔒  Заблокировать все ключи</value></data>
+<data name="Lock_all_keys_2" xml:space="preserve"><value>Заблокировать все ключи</value></data>
+<data name="Locked" xml:space="preserve"><value>Заблокирован</value></data>
+<data name="Locking_removes_this_key_from_the_agent_To_resto" xml:space="preserve"><value>После блокировки ключ пропадёт из агента. Вернуть его можно только повторным добавлением исходного файла. Убедитесь, что файл сохранён.</value></data>
+<data name="Manual_locking_and_the_idle_timeout_may_end_acce" xml:space="preserve"><value>Ручная блокировка и общий таймер простоя могут завершить доступ раньше.</value></data>
+<data name="min" xml:space="preserve"><value> мин</value></data>
+<data name="No_automatic_retry_Enter_the_PIN_again" xml:space="preserve"><value>Автоматически повторять не будем. Введите PIN заново.</value></data>
+<data name="No_matching_events" xml:space="preserve"><value>Нет подходящих событий</value></data>
+<data name="No_PIV_certificates_available_for_SSH" xml:space="preserve"><value>Не найдено сертификатов PIV для SSH.</value></data>
+<data name="No_signature_exists_yet_Only_Sign_authorizes_sig" xml:space="preserve"><value>Подпись ещё не создана. Она появится только после нажатия «Подписать». При отказе или тайм-ауте подписи не будет.</value></data>
+<data name="No_valid_EXE_signature" xml:space="preserve"><value>Нет действующей цифровой подписи EXE</value></data>
+<data name="No_verified_backup_Without_one_you_cannot_restor" xml:space="preserve"><value>Резервная копия не подтверждена. Без неё ключ нельзя будет восстановить. Для удаления введите точное имя ключа.
+</value></data>
+<data name="of" xml:space="preserve"><value> из </value></data>
+<data name="off" xml:space="preserve"><value>выключен</value></data>
+<data name="off_2" xml:space="preserve"><value>○ выключен</value></data>
+<data name="Offer_to_clients" xml:space="preserve"><value>Выдавать клиентам</value></data>
+<data name="OK" xml:space="preserve"><value>Понятно</value></data>
+<data name="Only_the_agent_entry_will_be_removed" xml:space="preserve"><value>Удаляется только запись в агенте.</value></data>
+<data name="Open_file" xml:space="preserve"><value>Открыть файл</value></data>
+<data name="OpenSSH_passphrase" xml:space="preserve"><value>Пароль файла OpenSSH</value></data>
+<data name="Operation_failed" xml:space="preserve"><value>Ошибка операции</value></data>
+<data name="Pause_agent" xml:space="preserve"><value>Ⅱ  Приостановить агент</value></data>
+<data name="Pause_agent_2" xml:space="preserve"><value>Приостановить агент</value></data>
+<data name="Paused" xml:space="preserve"><value>Работа приостановлена</value></data>
+<data name="Paused_2" xml:space="preserve"><value>Пауза</value></data>
+<data name="Per_signature" xml:space="preserve"><value>При каждой подписи</value></data>
+<data name="PIN_accepted" xml:space="preserve"><value>PIN принят</value></data>
+<data name="PIN_attempts_left" xml:space="preserve"><value>Осталось попыток PIN: </value></data>
+<data name="PIN_entry" xml:space="preserve"><value>Ввод PIN</value></data>
+<data name="PIN_locked" xml:space="preserve"><value>PIN заблокирован</value></data>
+<data name="PIN_must_contain_6_8_bytes" xml:space="preserve"><value>PIN должен содержать 6–8 байт</value></data>
+<data name="PIN_required" xml:space="preserve"><value>Нужен PIN</value></data>
+<data name="PIN_required_2" xml:space="preserve"><value>Требуется PIN</value></data>
+<data name="Pipe_client" xml:space="preserve"><value>Клиент канала · </value></data>
+<data name="PIV_session_open" xml:space="preserve"><value>Сеанс PIV открыт</value></data>
+<data name="Public_key_pub" xml:space="preserve"><value>Открытый ключ (.pub)</value></data>
+<data name="RDP_disconnected" xml:space="preserve"><value>Отключение RDP</value></data>
+<data name="Remaining" xml:space="preserve"><value>Осталось </value></data>
+<data name="Request_denied_Waiting_for_the_provider_to_finis" xml:space="preserve"><value>Запрос отклонён. Ожидание завершения операции провайдера.</value></data>
+<data name="Request_limit_exceeded" xml:space="preserve"><value>Превышен лимит запросов</value></data>
+<data name="Request_limit_reached" xml:space="preserve"><value>Достигнут лимит запросов</value></data>
+<data name="Requested_by" xml:space="preserve"><value>Кто запросил</value></data>
+<data name="Requires_a_YubiKey_Smart_card_changes_also_lock_" xml:space="preserve"><value>Нужна подключённая YubiKey. Изменение состава смарт-карт также блокирует ключ.</value></data>
+<data name="Result" xml:space="preserve"><value>Результат</value></data>
+<data name="Resume" xml:space="preserve"><value>Продолжить</value></data>
+<data name="Resume_agent" xml:space="preserve"><value>▷  Продолжить работу агента</value></data>
+<data name="Resume_agent_2" xml:space="preserve"><value>Продолжить работу агента</value></data>
+<data name="Resumed" xml:space="preserve"><value>Работа возобновлена</value></data>
+<data name="Retry" xml:space="preserve"><value>Повторить</value></data>
+<data name="s" xml:space="preserve"><value> сек.</value></data>
+<data name="s_2" xml:space="preserve"><value> с.</value></data>
+<data name="Save" xml:space="preserve"><value>Сохранить</value></data>
+<data name="Screen_locked" xml:space="preserve"><value>Экран заблокирован</value></data>
+<data name="Search" xml:space="preserve"><value>Поиск  </value></data>
+<data name="Search_2" xml:space="preserve"><value>Поиск</value></data>
+<data name="Search_all_columns" xml:space="preserve"><value>Поиск по всем столбцам</value></data>
+<data name="Search_all_columns_Set_0_for_memory_only_Up_to_1" xml:space="preserve"><value>Поиск по всем столбцам. 0 дней — только в памяти. На экране до 150 событий, экспорт включает все совпадения.</value></data>
+<data name="Search_by_name" xml:space="preserve"><value>Поиск по имени</value></data>
+<data name="Security" xml:space="preserve"><value>Безопасность</value></data>
+<data name="Server_details_are_not_provided_to_the_agent" xml:space="preserve"><value>Сервер — агенту не передаётся</value></data>
+<data name="Session_changed" xml:space="preserve"><value>Сеанс изменился</value></data>
+<data name="Session_changed_2" xml:space="preserve"><value>Смена сеанса</value></data>
+<data name="Settings" xml:space="preserve"><value>Настройки</value></data>
+<data name="Settings_saved" xml:space="preserve"><value>Настройки сохранены</value></data>
+<data name="SHA256_fingerprint" xml:space="preserve"><value>Отпечаток SHA256</value></data>
+<data name="Sign" xml:space="preserve"><value>Подписать</value></data>
+<data name="Sign_SSH_login" xml:space="preserve"><value>Подписать вход по SSH?</value></data>
+<data name="Signature_created" xml:space="preserve"><value>Подпись создана</value></data>
+<data name="Signed_out" xml:space="preserve"><value>Выход из Windows</value></data>
+<data name="Smart_card" xml:space="preserve"><value>Смарт-карта</value></data>
+<data name="Smart_card_PIN" xml:space="preserve"><value>PIN смарт-карты</value></data>
+<data name="SSH_keys" xml:space="preserve"><value>Ключи SSH</value></data>
+<data name="SSH_request_denied_No_signature_created_Reconnec" xml:space="preserve"><value>Запрос SSH отклонён. Подписи нет. После разблокировки подключитесь заново.</value></data>
+<data name="SSH_signature" xml:space="preserve"><value>SSH-подпись</value></data>
+<data name="SSH_signature_request" xml:space="preserve"><value>Запрос SSH-подписи</value></data>
+<data name="Started" xml:space="preserve"><value>Запущен</value></data>
+<data name="State" xml:space="preserve"><value>Состояние</value></data>
+<data name="Storage" xml:space="preserve"><value>Где хранить ключ</value></data>
+<data name="Storage_and_access" xml:space="preserve"><value>Хранение и доступ</value></data>
+<data name="Symbol" xml:space="preserve"><value>»?</value></data>
+<data name="The_cache_survives_Windows_lock_Manual_lock_and_" xml:space="preserve"><value>До выхода ключ остаётся доступен при блокировке Windows, если для него не выбрано «Всегда».</value></data>
+<data name="The_protected_copy_will_be_deleted" xml:space="preserve"><value>Будет удалена защищённая копия · </value></data>
+<data name="This_cannot_be_undone" xml:space="preserve"><value>Отменить нельзя.</value></data>
+<data name="This_key_will_be_removed_from_memory" xml:space="preserve"><value>Ключ будет удалён из памяти.</value></data>
+<data name="Timed_out" xml:space="preserve"><value>Истекло время ожидания</value></data>
+<data name="Touch_the_gold_contact_on" xml:space="preserve"><value>Коснитесь золотого контакта на </value></data>
+<data name="Touch_your_YubiKey" xml:space="preserve"><value>Коснитесь YubiKey</value></data>
+<data name="unavailable" xml:space="preserve"><value>не указан</value></data>
+<data name="Unavailable_keys" xml:space="preserve"><value>Недоступные ключи: </value></data>
+<data name="Unblock_the_PIN_with_your_PUK_in_YubiKey_Manager" xml:space="preserve"><value>Разблокируйте PIN с помощью PUK в YubiKey Manager. Другие устройства не затронуты.</value></data>
+<data name="Unknown_pipe_client" xml:space="preserve"><value>Клиент канала неизвестен.</value></data>
+<data name="Unknown_program_Pageant_provides_no_reliable_cli" xml:space="preserve"><value>Программа неизвестна. Pageant не передаёт надёжные сведения о клиенте.</value></data>
+<data name="Unknown_source_Sign_only_if_you_started_this_con" xml:space="preserve"><value>Источник не установлен. Подписывайте, только если сами начали подключение в MobaXterm или PuTTY.</value></data>
+<data name="Unlock" xml:space="preserve"><value>Разблокировать</value></data>
+<data name="Unlock_duration" xml:space="preserve"><value>Срок разблокировки</value></data>
+<data name="Unlock_key" xml:space="preserve"><value>Разблокировать ключ</value></data>
+<data name="Unlocked" xml:space="preserve"><value>Разблокирован</value></data>
+<data name="Until" xml:space="preserve"><value>До </value></data>
+<data name="Until_exit" xml:space="preserve"><value>До выхода</value></data>
+<data name="Until_PIV_logout" xml:space="preserve"><value>До закрытия сеанса PIV</value></data>
+<data name="Until_removal" xml:space="preserve"><value>До извлечения</value></data>
+<data name="Until_Windows_locks" xml:space="preserve"><value>До блокировки Windows</value></data>
+<data name="User" xml:space="preserve"><value>Пользователь · </value></data>
+<data name="User_request" xml:space="preserve"><value>По команде пользователя</value></data>
+<data name="What_happens_next" xml:space="preserve"><value>Что будет</value></data>
+<data name="YubiKey_PIN_locked" xml:space="preserve"><value>PIN-код YubiKey заблокирован</value></data>
+<data name="V21_24_hours" xml:space="preserve"><value>За сутки</value></data>
+<data name="V21_30_days" xml:space="preserve"><value>30 дней</value></data>
+<data name="V21_7_days" xml:space="preserve"><value>7 дней</value></data>
+<data name="V21_90_days" xml:space="preserve"><value>90 дней</value></data>
+<data name="V21_Adjusts_text_and_controls_in_the_main_window" xml:space="preserve"><value>Меняет размер текста и элементов главного окна.</value></data>
+<data name="V21_All" xml:space="preserve"><value>Все</value></data>
+<data name="V21_All_applications_allowed" xml:space="preserve"><value>Разрешены все приложения</value></data>
+<data name="V21_All_time" xml:space="preserve"><value>За всё время</value></data>
+<data name="V21_Allowed_applications" xml:space="preserve"><value>Разрешённые приложения</value></data>
+<data name="V21_Always" xml:space="preserve"><value>Всегда</value></data>
+<data name="V21_Applications" xml:space="preserve"><value>Приложения</value></data>
+<data name="V21_Applied" xml:space="preserve"><value>Применено</value></data>
+<data name="V21_Apply" xml:space="preserve"><value>Применить</value></data>
+<data name="V21_Apply_pipe" xml:space="preserve"><value>Применить канал</value></data>
+<data name="V21_Ask_for_PIN_on_insertion" xml:space="preserve"><value>Запрашивать PIN при подключении</value></data>
+<data name="V21_Ask_Windows_to_exclude_prompts_from_screen_captu" xml:space="preserve"><value>Скрывать запросы PIN, пароля и подписи от захвата там, где это поддерживает Windows.</value></data>
+<data name="V21_Automatic_recovery" xml:space="preserve"><value>Автоматическое восстановление</value></data>
+<data name="V21_Automatically_restore_endpoints" xml:space="preserve"><value>Восстанавливать подключение автоматически</value></data>
+<data name="V21_Both_channels_blocked_for_this_key" xml:space="preserve"><value>Оба канала закрыты для ключа.</value></data>
+<data name="V21_Cancel" xml:space="preserve"><value>Отмена</value></data>
+<data name="V21_Card_change" xml:space="preserve"><value>Смена карт</value></data>
+<data name="V21_Certificate_slots_9A_9C_9D_9E_and_82_95_Attestat" xml:space="preserve"><value>Слоты 9A, 9C, 9D, 9E и 82–95 с сертификатом. Ключ аттестации скрыт.</value></data>
+<data name="V21_Change" xml:space="preserve"><value>Изменить…</value></data>
+<data name="V21_Check_EXE_paths" xml:space="preserve"><value>Проверьте пути EXE.</value></data>
+<data name="V21_Check_the_key_name" xml:space="preserve"><value>Проверьте имя ключа.</value></data>
+<data name="V21_Choose_EXE" xml:space="preserve"><value>Выбрать EXE…</value></data>
+<data name="V21_Clear" xml:space="preserve"><value>Очистить…</value></data>
+<data name="V21_Clear_cached_files_on_remote_desktop_disconnect_" xml:space="preserve"><value>Блокировать файловые ключи при отключении удалённого рабочего стола, кроме режима «До выхода».</value></data>
+<data name="V21_Clear_cached_files_on_screen_lock_except_those_s" xml:space="preserve"><value>Сбрасывать кэш файловых ключей при блокировке экрана, кроме режима «До выхода».</value></data>
+<data name="V21_Clear_cached_keys_before_sleep_except_those_set_" xml:space="preserve"><value>Сбрасывать кэш перед сном, кроме ключей с режимом «До выхода».</value></data>
+<data name="V21_Close_to_tray" xml:space="preserve"><value>Сворачивать в трей при закрытии</value></data>
+<data name="V21_Close_unanswered_PIN_and_password_prompts" xml:space="preserve"><value>Закрывать окно ввода по истечении времени.</value></data>
+<data name="V21_Concurrent_signing_requests_are_rejected" xml:space="preserve"><value>Одновременные запросы подписи отклоняются.</value></data>
+<data name="V21_Confirm_each_signature" xml:space="preserve"><value>Подтверждать каждую подпись</value></data>
+<data name="V21_Confirm_every_signature" xml:space="preserve"><value>Подтверждать каждую подпись</value></data>
+<data name="V21_Confirmation_seconds" xml:space="preserve"><value>Подтверждение, сек</value></data>
+<data name="V21_Copied" xml:space="preserve"><value>Скопировано</value></data>
+<data name="V21_Copy_SSH_AUTH_SOCK" xml:space="preserve"><value>Копировать SSH_AUTH_SOCK</value></data>
+<data name="V21_Dark" xml:space="preserve"><value>Тёмная</value></data>
+<data name="V21_days" xml:space="preserve"><value> дней</value></data>
+<data name="V21_Decline_unanswered_signature_requests_after_this" xml:space="preserve"><value>Отказать в подписи, если за это время нет ответа.</value></data>
+<data name="V21_Delete" xml:space="preserve"><value>Удалить…</value></data>
+<data name="V21_Denied" xml:space="preserve"><value>Отказ</value></data>
+<data name="V21_Detect_insertion" xml:space="preserve"><value>Отслеживать вставку</value></data>
+<data name="V21_Discard" xml:space="preserve"><value>Не сохранять</value></data>
+<data name="V21_Discover_PIV_keys_when_a_card_is_inserted" xml:space="preserve"><value>При подключении автоматически искать ключи PIV.</value></data>
+<data name="V21_Display_name" xml:space="preserve"><value>Отображаемое имя</value></data>
+<data name="V21_Effective_access" xml:space="preserve"><value>Итог для этого ключа</value></data>
+<data name="V21_Error" xml:space="preserve"><value>⚠ Ошибка</value></data>
+<data name="V21_Error_2" xml:space="preserve"><value>Ошибка</value></data>
+<data name="V21_Errors" xml:space="preserve"><value>Ошибки</value></data>
+<data name="V21_Events_disappear_on_exit" xml:space="preserve"><value>События пропадут при выходе из агента</value></data>
+<data name="V21_Export_CSV" xml:space="preserve"><value>Экспорт CSV…</value></data>
+<data name="V21_For_clients_configured_to_use_external_Pageant" xml:space="preserve"><value>Для клиентов с поддержкой внешнего Pageant.</value></data>
+<data name="V21_global" xml:space="preserve"><value> · общие</value></data>
+<data name="V21_Global_manual_lock" xml:space="preserve"><value>Общие · ручная блокировка</value></data>
+<data name="V21_idle" xml:space="preserve"><value>, простой </value></data>
+<data name="V21_Idle_minutes_0_disables" xml:space="preserve"><value>Простой, мин · 0 отключает</value></data>
+<data name="V21_Incorrect_YubiKey_PIN" xml:space="preserve"><value>Неверный PIN-код YubiKey</value></data>
+<data name="V21_Inherit" xml:space="preserve"><value>Как в общих</value></data>
+<data name="V21_Interface_language" xml:space="preserve"><value>Язык интерфейса</value></data>
+<data name="V21_Invalid_pipe_name" xml:space="preserve"><value>Недопустимое имя канала</value></data>
+<data name="V21_Keep_serving_SSH_clients_when_the_window_closes" xml:space="preserve"><value>При закрытии окна агент продолжит отвечать SSH-клиентам.</value></data>
+<data name="V21_Key" xml:space="preserve"><value>Ключ · </value></data>
+<data name="V21_key_2" xml:space="preserve"><value> · ключ</value></data>
+<data name="V21_Key_client_text" xml:space="preserve"><value>Ключ, клиент, текст</value></data>
+<data name="V21_Key_confirm_each_signature" xml:space="preserve"><value>Ключ · подтверждение каждой подписи</value></data>
+<data name="V21_Key_locked" xml:space="preserve"><value>Ключ заблокирован</value></data>
+<data name="V21_Keys_locked" xml:space="preserve"><value>Ключи заблокированы</value></data>
+<data name="V21_Language_for_agent_menus_and_prompts" xml:space="preserve"><value>Язык меню и диалогов агента.</value></data>
+<data name="V21_Last_failed_connection" xml:space="preserve"><value>Последнее неудачное подключение · </value></data>
+<data name="V21_Light" xml:space="preserve"><value>Светлая</value></data>
+<data name="V21_Limit_signing_requests_across_all_clients" xml:space="preserve"><value>Ограничить число запросов подписи для всех клиентов вместе.</value></data>
+<data name="V21_Listening" xml:space="preserve"><value>● Слушает</value></data>
+<data name="V21_Lock" xml:space="preserve"><value>Заблокировать</value></data>
+<data name="V21_Lock_all_keys_after_this_period_without_signing" xml:space="preserve"><value>Блокировать все ключи после этого времени без подписей.</value></data>
+<data name="V21_Lock_all_keys_when_a_card_is_inserted_or_removed" xml:space="preserve"><value>Извлечение или подключение карты сбросит доступ ко всем ключам.</value></data>
+<data name="V21_Lock_all_on_card_changes" xml:space="preserve"><value>Блокировать всё при смене смарт-карт</value></data>
+<data name="V21_Lock_on_card_change" xml:space="preserve"><value>Блокировать при смене смарт-карт</value></data>
+<data name="V21_Lock_on_sleep" xml:space="preserve"><value>Блокировать при переходе в сон</value></data>
+<data name="V21_Lock_this_key" xml:space="preserve"><value>Заблокировать этот ключ</value></data>
+<data name="V21_Lock_with_Windows" xml:space="preserve"><value>Блокировать с Windows</value></data>
+<data name="V21_Memory_only" xml:space="preserve"><value>Только в памяти</value></data>
+<data name="V21_min" xml:space="preserve"><value> мин</value></data>
+<data name="V21_Never" xml:space="preserve"><value>Никогда</value></data>
+<data name="V21_no" xml:space="preserve"><value>нет</value></data>
+<data name="V21_no_2" xml:space="preserve"><value> (нет)</value></data>
+<data name="V21_No_devices" xml:space="preserve"><value>Нет устройств</value></data>
+<data name="V21_No_matches" xml:space="preserve"><value>Ничего не найдено</value></data>
+<data name="V21_no_valid_signature" xml:space="preserve"><value>нет действующей подписи</value></data>
+<data name="V21_Off" xml:space="preserve"><value>○ Выключен</value></data>
+<data name="V21_Older_records_on_disk_will_be_deleted" xml:space="preserve"><value>Старые записи на диске будут удалены.</value></data>
+<data name="V21_One_absolute_EXE_path_per_line_Empty_allows_all_" xml:space="preserve"><value>Полный путь к EXE на каждой строке. Пусто — все приложения. При наличии списка доступен только OpenSSH. Проверяется путь клиента канала.</value></data>
+<data name="V21_Open_a_PIV_session_on_insertion_before_the_first" xml:space="preserve"><value>Открывать сеанс PIV при вставке карты, до первого запроса SSH.</value></data>
+<data name="V21_OpenSSH_only" xml:space="preserve"><value>Только OpenSSH</value></data>
+<data name="V21_OpenSSH_pipe_name_changed" xml:space="preserve"><value>Изменено имя канала OpenSSH.</value></data>
+<data name="V21_Other_clients_will_lose_access_to_the_system_age" xml:space="preserve"><value>Другие клиенты потеряют доступ к системному агенту. Потребуются права администратора.</value></data>
+<data name="V21_outside_system_folders" xml:space="preserve"><value> · вне системных папок</value></data>
+<data name="V21_override" xml:space="preserve"><value>изменено</value></data>
+<data name="V21_Pageant_does_not_identify_the_calling_applicatio" xml:space="preserve"><value>Pageant не сообщает, какая программа обратилась.</value></data>
+<data name="V21_Pageant_unavailable_The_EXE_list_applies_only_to" xml:space="preserve"><value>Pageant недоступен. Список EXE работает только для OpenSSH. MobaXterm и PuTTY не получат ключ через Pageant.</value></data>
+<data name="V21_Path_to_libykcs11_dll_Changes_take_effect_after_" xml:space="preserve"><value>Путь к библиотеке libykcs11.dll. Новый путь применяется при следующем запуске.</value></data>
+<data name="V21_Path_verified_Restart_the_agent" xml:space="preserve"><value>Путь проверен. Перезапустите агент.</value></data>
+<data name="V21_PIN_and_password_seconds" xml:space="preserve"><value>PIN и пароль, сек</value></data>
+<data name="V21_PIN_and_touch_unknown" xml:space="preserve"><value>PIN и Touch неизвестны</value></data>
+<data name="V21_PIN_on_every_use" xml:space="preserve"><value>PIN при каждом использовании.</value></data>
+<data name="V21_PIN_on_first_use_in_a_session" xml:space="preserve"><value>PIN при первом обращении в сеансе.</value></data>
+<data name="V21_PINs_passwords_and_signing_data_are_never_logged" xml:space="preserve"><value>PIN, пароли и подписываемые данные в журнал не записываются.</value></data>
+<data name="V21_Pipe_name" xml:space="preserve"><value>Имя канала</value></data>
+<data name="V21_Pipe_unavailable_Owner_not_verified" xml:space="preserve"><value>Канал недоступен. Владелец не подтверждён.</value></data>
+<data name="V21_PIV_is_reset_on_lock_sleep_and_card_changes" xml:space="preserve"><value>Агент сбрасывает сеанс PIV при блокировке, сне и смене карт.</value></data>
+<data name="V21_PIV_PIN_error" xml:space="preserve"><value>Ошибка PIN-кода PIV</value></data>
+<data name="V21_Press_to_apply_Range" xml:space="preserve"><value>Нажмите ✓ для применения. Допустимо от </value></data>
+<data name="V21_RDP_disconnect" xml:space="preserve"><value>Отключение RDP</value></data>
+<data name="V21_Refresh" xml:space="preserve"><value>Обновить</value></data>
+<data name="V21_Requests_per_minute_0_unlimited" xml:space="preserve"><value>Подписей в минуту · 0 без лимита</value></data>
+<data name="V21_Reset_filters" xml:space="preserve"><value>Сбросить фильтры</value></data>
+<data name="V21_Restricted" xml:space="preserve"><value>Ограничения</value></data>
+<data name="V21_Result_code" xml:space="preserve"><value>Код результата</value></data>
+<data name="V21_Retention" xml:space="preserve"><value>Хранение  </value></data>
+<data name="V21_Retry_unavailable_endpoints_every_20_seconds" xml:space="preserve"><value>Повторять подключение каждые 20 секунд.</value></data>
+<data name="V21_Retry_unavailable_endpoints_every_20_seconds_2" xml:space="preserve"><value>Если канал занят или недоступен, повторять попытку каждые 20 секунд.</value></data>
+<data name="V21_Running" xml:space="preserve"><value>Запущена</value></data>
+<data name="V21_Running_2" xml:space="preserve"><value>Работает</value></data>
+<data name="V21_Save" xml:space="preserve"><value>Сохранить</value></data>
+<data name="V21_Save_changes" xml:space="preserve"><value>Сохранить изменения?</value></data>
+<data name="V21_Save_pipe" xml:space="preserve"><value>Сохранить канал</value></data>
+<data name="V21_Saved_pipe_command_copied" xml:space="preserve"><value>Команда для сохранённого канала скопирована</value></data>
+<data name="V21_Scale" xml:space="preserve"><value>Масштаб</value></data>
+<data name="V21_Screen_capture_protection_for_prompts" xml:space="preserve"><value>Защита диалогов от захвата экрана</value></data>
+<data name="V21_Shorten_retention" xml:space="preserve"><value>Сократить срок хранения?</value></data>
+<data name="V21_Show" xml:space="preserve"><value>Показать</value></data>
+<data name="V21_Show_connection_and_signing_error_notifications" xml:space="preserve"><value>Показывать уведомления об ошибках подключения и подписи.</value></data>
+<data name="V21_Show_more" xml:space="preserve"><value>Показать ещё</value></data>
+<data name="V21_Showing_0_of_1" xml:space="preserve"><value>Показано {0} из {1}</value></data>
+<data name="V21_Signature_cancelled_or_card_session_changed" xml:space="preserve"><value>Подпись отменена или сеанс карты изменился.</value></data>
+<data name="V21_signature_verified" xml:space="preserve"><value> · подпись проверена</value></data>
+<data name="V21_Sleep" xml:space="preserve"><value>Сон</value></data>
+<data name="V21_Sleep_2" xml:space="preserve"><value>Переход в сон</value></data>
+<data name="V21_ssh_and_ssh_add_use_this_pipe_to_reach_YubiPivAg" xml:space="preserve"><value>По этому каналу ssh и ssh-add обращаются к YubiPivAgent.</value></data>
+<data name="V21_Start_minimized" xml:space="preserve"><value>Запускать в трее</value></data>
+<data name="V21_Start_with_just_the_tray_icon" xml:space="preserve"><value>При запуске показывать только значок рядом с часами.</value></data>
+<data name="V21_Start_with_Windows" xml:space="preserve"><value>Запускать вместе с Windows</value></data>
+<data name="V21_Starts_the_agent_when_you_sign_in" xml:space="preserve"><value>Агент запустится при входе в вашу учётную запись.</value></data>
+<data name="V21_Stay" xml:space="preserve"><value>Остаться</value></data>
+<data name="V21_Stop" xml:space="preserve"><value>Остановить</value></data>
+<data name="V21_Stop_not_confirmed" xml:space="preserve"><value>Остановка не подтверждена</value></data>
+<data name="V21_Stop_service" xml:space="preserve"><value>Остановить службу…</value></data>
+<data name="V21_Stop_ssh_agent_service" xml:space="preserve"><value>Остановить службу ssh-agent?</value></data>
+<data name="V21_Stopped" xml:space="preserve"><value>Остановлена</value></data>
+<data name="V21_Stopped_no_conflict" xml:space="preserve"><value>Остановлена · конфликта нет</value></data>
+<data name="V21_Storage_and_duration" xml:space="preserve"><value>Хранение и срок</value></data>
+<data name="V21_Storage_and_duration_2" xml:space="preserve"><value>Хранение и срок доступа</value></data>
+<data name="V21_System" xml:space="preserve"><value>Системная</value></data>
+<data name="V21_System_follows_the_Windows_app_theme" xml:space="preserve"><value>Системная тема следует режиму приложений Windows.</value></data>
+<data name="V21_The_agent_sees_the_pipe_client_The_remote_server" xml:space="preserve"><value>Виден клиент канала. Удалённый сервер агенту не передаётся.</value></data>
+<data name="V21_The_default_is_openssh_ssh_agent_For_custom_name" xml:space="preserve"><value>Стандартное имя — openssh-ssh-agent. Для другого имени задайте SSH_AUTH_SOCK в консоли.</value></data>
+<data name="V21_The_ssh_agent_service_PID_1_owns_0_OpenSSH_reque" xml:space="preserve"><value>Канал {0} занят службой ssh-agent (PID {1}). Запросы OpenSSH сюда не приходят.</value></data>
+<data name="V21_Theme" xml:space="preserve"><value>Тема</value></data>
+<data name="V21_This_key_s_Windows_lock_rules_apply" xml:space="preserve"><value>Действуют правила блокировки Windows этого ключа.</value></data>
+<data name="V21_This_separate_OpenSSH_service_may_occupy_the_def" xml:space="preserve"><value>Это отдельный агент OpenSSH. Если он занимает стандартный канал, выберите другое имя для YubiPivAgent или остановите службу в Windows.</value></data>
+<data name="V21_Timeout" xml:space="preserve"><value>Тайм-аут</value></data>
+<data name="V21_Token" xml:space="preserve"><value>Токен · </value></data>
+<data name="V21_Unavailable" xml:space="preserve"><value>Недоступна</value></data>
+<data name="V21_unavailable_2" xml:space="preserve"><value>проверить нельзя</value></data>
+<data name="V21_Unknown_application" xml:space="preserve"><value>Программа неизвестна</value></data>
+<data name="V21_Unlock_again_after_the_selected_interval" xml:space="preserve"><value>По истечении срока потребуется повторный доступ к ключу.</value></data>
+<data name="V21_Unsaved_changes" xml:space="preserve"><value>Несохранённых изменений: </value></data>
+<data name="V21_unverified" xml:space="preserve"><value>проверить нельзя</value></data>
+<data name="V21_Update_draft" xml:space="preserve"><value>В черновик</value></data>
+<data name="V21_Use_a_pipe_name_without_spaces_or_a_prefix" xml:space="preserve"><value>Укажите имя канала без префикса и пробелов.</value></data>
+<data name="V21_Windows_lock" xml:space="preserve"><value>Блокировка Windows</value></data>
+<data name="V21_Windows_notifications" xml:space="preserve"><value>Уведомления Windows</value></data>
+<data name="V21_Windows_service_ssh_agent" xml:space="preserve"><value>Служба Windows · ssh-agent</value></data>
+<data name="V21_Windows_system_service_ssh_agent" xml:space="preserve"><value>Системная служба Windows · ssh-agent</value></data>
+<data name="V21_Wrong_PIN" xml:space="preserve"><value>Неверный PIN</value></data>
+<data name="V21_yes" xml:space="preserve"><value>да</value></data>
+<data name="V21_yes_2" xml:space="preserve"><value> (да)</value></data>
+<data name="ServiceHelp" xml:space="preserve"><value>Системный агент может занять стандартный канал OpenSSH.</value></data>
+<data name="AgentListening" xml:space="preserve"><value>YubiPivAgent слушает выбранный канал. Останавливать службу необязательно.</value></data>
+<data name="ChannelPending" xml:space="preserve"><value>Имя канала ещё не применено. Переключатели действуют сразу.</value></data>
+<data name="LogTime" xml:space="preserve"><value>Время</value></data>
+<data name="LogClient" xml:space="preserve"><value>Клиент и канал</value></data>
+<data name="LogToday" xml:space="preserve"><value>Сегодня</value></data>
+<data name="DismissFailure" xml:space="preserve"><value>Скрыть это уведомление. Запись останется в журнале.</value></data>
+<data name="CopyHash" xml:space="preserve"><value>Копировать отпечаток SHA256</value></data>
+<data name="CopyPublic" xml:space="preserve"><value>Копировать публичный ключ</value></data>
+<data name="PublicLabel" xml:space="preserve"><value>Публичный ключ</value></data>
+<data name="BrowseDll" xml:space="preserve"><value>Выбрать файл…</value></data>
+<data name="SavePipe" xml:space="preserve"><value>Сохранить имя канала</value></data>
+<data name="SlotPolicy" xml:space="preserve"><value>Политика слота: </value></data>
+<data name="PolicyMissing" xml:space="preserve"><value>нет данных</value></data>
+<data name="AddToAgent" xml:space="preserve"><value>Добавить ключ в агент</value></data>
+<data name="RemoveFromAgent" xml:space="preserve"><value>Убрать ключ из агента</value></data>
+<data name="ForgetDisconnected" xml:space="preserve"><value>Удалить из списка</value></data></root>

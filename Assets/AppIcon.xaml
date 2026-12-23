@@ -1,0 +1,67 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- YubiPivAgent, значок «вариант A»: щит с замочной скважиной.
+         Векторные версии для интерфейса (шапка окна, «О программе», диалоги).
+         .ico для exe и трея лежат рядом, в корне пакета и в папке tray. -->
+
+    <!-- Цветной логотип для 32 DIP и крупнее (сетка 48). -->
+    <DrawingImage x:Key="AppLogo">
+        <DrawingImage.Drawing>
+            <DrawingGroup ClipGeometry="M0,0 V48 H48 V0 Z">
+                <GeometryDrawing Brush="#13867A"
+                                 Geometry="M24,4 L41,10.5 V22 C41,33 33.8,40.6 24,44 C14.2,40.6 7,33 7,22 V10.5 Z"/>
+                <GeometryDrawing Brush="#6BDFC9"
+                                 Geometry="M24,4 L41,10.5 V22 C41,33 33.8,40.6 24,44 Z"/>
+                <GeometryDrawing Brush="#0B2A25">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="24,20" RadiusX="5" RadiusY="5"/>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#0B2A25" Geometry="M21.6,23 H26.4 L28,33 H20 Z"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- Цветной логотип для 16–24 DIP (сетка 16, выровнена по пикселям при 100%). -->
+    <DrawingImage x:Key="AppLogoSmall">
+        <DrawingImage.Drawing>
+            <DrawingGroup ClipGeometry="M0,0 V16 H16 V0 Z">
+                <GeometryDrawing Brush="#13867A"
+                                 Geometry="M8,1 L14,3.25 V7.5 C14,11.2 11.5,13.7 8,15 C4.5,13.7 2,11.2 2,7.5 V3.25 Z"/>
+                <GeometryDrawing Brush="#6BDFC9"
+                                 Geometry="M8,1 L14,3.25 V7.5 C14,11.2 11.5,13.7 8,15 Z"/>
+                <GeometryDrawing Brush="#0B2A25">
+                    <GeometryDrawing.Geometry>
+                        <EllipseGeometry Center="8,6.5" RadiusX="2" RadiusY="2"/>
+                    </GeometryDrawing.Geometry>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="#0B2A25" Geometry="M7,7.5 H9 L9.5,11 H6.5 Z"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- Монохромный контурный знак (как в трее) для меню и кнопок.
+         Цвет берётся из ресурса AppGlyphBrush: задайте его в словаре темы,
+         например через кисть основного текста WPF UI. -->
+    <SolidColorBrush x:Key="AppGlyphBrush" Color="#EEF6FB"/>
+
+    <Geometry x:Key="AppGlyphOutline">M8,1.75 L13.25,3.75 V7.5 C13.25,10.8 11.1,13 8,14.25 C4.9,13 2.75,10.8 2.75,7.5 V3.75 Z</Geometry>
+    <Geometry x:Key="AppGlyphKeyhole">M8,5 A1.75,1.75 0 1 1 7.99,5 Z M7.1,7.6 H8.9 L9.3,10.6 H6.7 Z</Geometry>
+
+    <DrawingImage x:Key="AppGlyph">
+        <DrawingImage.Drawing>
+            <DrawingGroup ClipGeometry="M0,0 V16 H16 V0 Z">
+                <GeometryDrawing Geometry="{StaticResource AppGlyphOutline}">
+                    <GeometryDrawing.Pen>
+                        <Pen Brush="{DynamicResource AppGlyphBrush}" Thickness="1.5" LineJoin="Round"/>
+                    </GeometryDrawing.Pen>
+                </GeometryDrawing>
+                <GeometryDrawing Brush="{DynamicResource AppGlyphBrush}" Geometry="{StaticResource AppGlyphKeyhole}"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- Пример: <Image Source="{StaticResource AppLogoSmall}" Width="20" Height="20"
+                        RenderOptions.BitmapScalingMode="HighQuality" SnapsToDevicePixels="True"/> -->
+</ResourceDictionary>

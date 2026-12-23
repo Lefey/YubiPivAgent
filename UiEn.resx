@@ -1,0 +1,385 @@
+<root><resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>2.0</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+<data name="Access" xml:space="preserve"><value>Access…</value><comment>Перевод требует вычитки</comment></data>
+<data name="Activity" xml:space="preserve"><value>Activity</value><comment>Перевод требует вычитки</comment></data>
+<data name="Add_key" xml:space="preserve"><value>Add key</value><comment>Перевод требует вычитки</comment></data>
+<data name="Agent" xml:space="preserve"><value>Agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Agent_paused" xml:space="preserve"><value>Ⅱ  Agent paused</value><comment>Перевод требует вычитки</comment></data>
+<data name="All_states" xml:space="preserve"><value>All states</value><comment>Перевод требует вычитки</comment></data>
+<data name="Attempt_count_unavailable" xml:space="preserve"><value>Attempt count unavailable.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Attempts_remaining" xml:space="preserve"><value>Attempts remaining: </value><comment>Перевод требует вычитки</comment></data>
+<data name="Auto_decline_in" xml:space="preserve"><value>Auto-decline in </value><comment>Перевод требует вычитки</comment></data>
+<data name="Automatic_access" xml:space="preserve"><value>Automatic access</value><comment>Перевод требует вычитки</comment></data>
+<data name="Available" xml:space="preserve"><value>Available</value><comment>Перевод требует вычитки</comment></data>
+<data name="Backup_verified_You_can_import_the_key_again" xml:space="preserve"><value>Backup verified. You can import the key again.
+</value><comment>Перевод требует вычитки</comment></data>
+<data name="Cancel" xml:space="preserve"><value>Cancel</value><comment>Перевод требует вычитки</comment></data>
+<data name="Cancel_2" xml:space="preserve"><value>Cancel</value><comment>Перевод требует вычитки</comment></data>
+<data name="Cancelled" xml:space="preserve"><value>Cancelled</value><comment>Перевод требует вычитки</comment></data>
+<data name="Cannot_verify_EXE_publisher" xml:space="preserve"><value>Cannot verify EXE publisher</value><comment>Перевод требует вычитки</comment></data>
+<data name="Card_configuration_changed" xml:space="preserve"><value>Card configuration changed</value><comment>Перевод требует вычитки</comment></data>
+<data name="Card_connected" xml:space="preserve"><value>Card connected</value><comment>Перевод требует вычитки</comment></data>
+<data name="Card_removed" xml:space="preserve"><value>Card removed</value><comment>Перевод требует вычитки</comment></data>
+<data name="Channel_and_app" xml:space="preserve"><value>Channel and app</value><comment>Перевод требует вычитки</comment></data>
+<data name="Channel_or_app_denied" xml:space="preserve"><value>Channel or app denied</value><comment>Перевод требует вычитки</comment></data>
+<data name="Check_the_source_before_signing" xml:space="preserve"><value>Check the source before signing.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Claimed_by_the_client_not_verified" xml:space="preserve"><value>Claimed by the client, not verified</value><comment>Перевод требует вычитки</comment></data>
+<data name="Clear" xml:space="preserve"><value>Clear</value><comment>Перевод требует вычитки</comment></data>
+<data name="Client_claim_unverified" xml:space="preserve"><value>Client claim, unverified: </value><comment>Перевод требует вычитки</comment></data>
+<data name="Confirm_every_signature" xml:space="preserve"><value>Confirm every signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="Confirm_in_Windows_Hello" xml:space="preserve"><value>Confirm in Windows Hello</value><comment>Перевод требует вычитки</comment></data>
+<data name="Connect_a_YubiKey_or_add_a_key_file" xml:space="preserve"><value>Connect a YubiKey or add a key file.</value><comment>Перевод требует вычитки</comment></data>
+<data name="connected" xml:space="preserve"><value> connected</value><comment>Перевод требует вычитки</comment></data>
+<data name="Connections" xml:space="preserve"><value>Connections</value><comment>Перевод требует вычитки</comment></data>
+<data name="Copied" xml:space="preserve"><value>Copied</value><comment>Перевод требует вычитки</comment></data>
+<data name="Copy" xml:space="preserve"><value>Copy</value><comment>Перевод требует вычитки</comment></data>
+<data name="Copy_2" xml:space="preserve"><value>Copy ▾</value><comment>Перевод требует вычитки</comment></data>
+<data name="Date_and_time" xml:space="preserve"><value>Date and time</value><comment>Перевод требует вычитки</comment></data>
+<data name="Decline" xml:space="preserve"><value>Decline</value><comment>Перевод требует вычитки</comment></data>
+<data name="Delete" xml:space="preserve"><value>Delete “</value><comment>Перевод требует вычитки</comment></data>
+<data name="Delete_0_log_entries" xml:space="preserve"><value>Delete {0} log entries?</value><comment>Перевод требует вычитки</comment></data>
+<data name="Delete_2" xml:space="preserve"><value>Delete</value><comment>Перевод требует вычитки</comment></data>
+<data name="Delete_key" xml:space="preserve"><value>Delete key</value><comment>Перевод требует вычитки</comment></data>
+<data name="Deleted_from_agent" xml:space="preserve"><value>Deleted from agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Disconnected" xml:space="preserve"><value>Disconnected</value><comment>Перевод требует вычитки</comment></data>
+<data name="Disconnected_2" xml:space="preserve"><value>Disconnected</value><comment>Перевод требует вычитки</comment></data>
+<data name="Each_signature_needs_approval_Session_keys_stay_" xml:space="preserve"><value>Each signature needs approval. Session keys stay in memory until locked.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Enter_the_key_name" xml:space="preserve"><value>Enter the key name</value><comment>Перевод требует вычитки</comment></data>
+<data name="Entering_sleep" xml:space="preserve"><value>Entering sleep</value><comment>Перевод требует вычитки</comment></data>
+<data name="Event" xml:space="preserve"><value>Event</value><comment>Перевод требует вычитки</comment></data>
+<data name="EXE_publisher_has_not_been_verified" xml:space="preserve"><value>EXE publisher has not been verified.</value><comment>Перевод требует вычитки</comment></data>
+<data name="EXE_publisher_unverified" xml:space="preserve"><value>EXE publisher unverified</value><comment>Перевод требует вычитки</comment></data>
+<data name="EXE_signature_verified" xml:space="preserve"><value>EXE signature verified</value><comment>Перевод требует вычитки</comment></data>
+<data name="EXE_signature_verified_2" xml:space="preserve"><value> · EXE signature verified</value><comment>Перевод требует вычитки</comment></data>
+<data name="Exit" xml:space="preserve"><value>Exit</value><comment>Перевод требует вычитки</comment></data>
+<data name="Export" xml:space="preserve"><value>Export</value><comment>Перевод требует вычитки</comment></data>
+<data name="Export_first" xml:space="preserve"><value>Export first</value><comment>Перевод требует вычитки</comment></data>
+<data name="File_outside_the_Windows_folder" xml:space="preserve"><value>File outside the Windows folder. </value><comment>Перевод требует вычитки</comment></data>
+<data name="File_passphrase" xml:space="preserve"><value>File passphrase</value><comment>Перевод требует вычитки</comment></data>
+<data name="For_key" xml:space="preserve"><value>For key </value><comment>Перевод требует вычитки</comment></data>
+<data name="General" xml:space="preserve"><value>General</value><comment>Перевод требует вычитки</comment></data>
+<data name="Hidden" xml:space="preserve"><value>Hidden</value><comment>Перевод требует вычитки</comment></data>
+<data name="Hidden_from_clients" xml:space="preserve"><value>Hidden from clients</value><comment>Перевод требует вычитки</comment></data>
+<data name="Idle_timeout" xml:space="preserve"><value>Idle timeout</value><comment>Перевод требует вычитки</comment></data>
+<data name="If_the_window_is_hidden_check_the_taskbar" xml:space="preserve"><value>. If the window is hidden, check the taskbar.</value><comment>Перевод требует вычитки</comment></data>
+<data name="If_unanswered_this_request_will_be_denied_in_0_s" xml:space="preserve"><value>If unanswered, this request will be denied in {0} s. No signature will be created.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Incorrect_PIN" xml:space="preserve"><value>Incorrect PIN</value><comment>Перевод требует вычитки</comment></data>
+<data name="Incorrect_PIN_2" xml:space="preserve"><value>Incorrect PIN. </value><comment>Перевод требует вычитки</comment></data>
+<data name="Incorrect_PIN_remaining" xml:space="preserve"><value>Incorrect PIN, remaining </value><comment>Перевод требует вычитки</comment></data>
+<data name="Insert" xml:space="preserve"><value>Insert </value><comment>Перевод требует вычитки</comment></data>
+<data name="Invalid_signature_flags" xml:space="preserve"><value>Invalid signature flags</value><comment>Перевод требует вычитки</comment></data>
+<data name="Keep_days" xml:space="preserve"><value>Keep days</value><comment>Перевод требует вычитки</comment></data>
+<data name="Key" xml:space="preserve"><value>Key</value><comment>Перевод требует вычитки</comment></data>
+<data name="Key_access" xml:space="preserve"><value>Key access</value><comment>Перевод требует вычитки</comment></data>
+<data name="Key_disabled" xml:space="preserve"><value>Key disabled</value><comment>Перевод требует вычитки</comment></data>
+<data name="Key_enabled" xml:space="preserve"><value>Key enabled</value><comment>Перевод требует вычитки</comment></data>
+<data name="Key_imported" xml:space="preserve"><value>Key imported</value><comment>Перевод требует вычитки</comment></data>
+<data name="Key_unavailable" xml:space="preserve"><value>Key unavailable</value><comment>Перевод требует вычитки</comment></data>
+<data name="Last_attempt_Another_failure_locks_the_PIN_and_r" xml:space="preserve"><value>
+Last attempt. Another failure locks the PIN and requires the PUK.</value><comment>Перевод требует вычитки</comment></data>
+<data name="listening" xml:space="preserve"><value>listening</value><comment>Перевод требует вычитки</comment></data>
+<data name="listening_2" xml:space="preserve"><value>● listening</value><comment>Перевод требует вычитки</comment></data>
+<data name="Locate_backup" xml:space="preserve"><value>Locate backup…</value><comment>Перевод требует вычитки</comment></data>
+<data name="Lock" xml:space="preserve"><value>Lock</value><comment>Перевод требует вычитки</comment></data>
+<data name="Lock_2" xml:space="preserve"><value>Lock</value><comment>Перевод требует вычитки</comment></data>
+<data name="Lock_all_keys" xml:space="preserve"><value>🔒  Lock all keys</value><comment>Перевод требует вычитки</comment></data>
+<data name="Lock_all_keys_2" xml:space="preserve"><value>Lock all keys</value><comment>Перевод требует вычитки</comment></data>
+<data name="Locked" xml:space="preserve"><value>Locked</value><comment>Перевод требует вычитки</comment></data>
+<data name="Locking_removes_this_key_from_the_agent_To_resto" xml:space="preserve"><value>Locking removes this key from the agent. To restore it, add the original file again. Make sure you have saved the file.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Manual_locking_and_the_idle_timeout_may_end_acce" xml:space="preserve"><value>Manual locking and the idle timeout may end access earlier.</value><comment>Перевод требует вычитки</comment></data>
+<data name="min" xml:space="preserve"><value> min</value><comment>Перевод требует вычитки</comment></data>
+<data name="No_automatic_retry_Enter_the_PIN_again" xml:space="preserve"><value>No automatic retry. Enter the PIN again.</value><comment>Перевод требует вычитки</comment></data>
+<data name="No_matching_events" xml:space="preserve"><value>No matching events</value><comment>Перевод требует вычитки</comment></data>
+<data name="No_PIV_certificates_available_for_SSH" xml:space="preserve"><value>No PIV certificates available for SSH.</value><comment>Перевод требует вычитки</comment></data>
+<data name="No_signature_exists_yet_Only_Sign_authorizes_sig" xml:space="preserve"><value>No signature exists yet. Only Sign authorizes signing. Declining or timing out never authorizes it.</value><comment>Перевод требует вычитки</comment></data>
+<data name="No_valid_EXE_signature" xml:space="preserve"><value>No valid EXE signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="No_verified_backup_Without_one_you_cannot_restor" xml:space="preserve"><value>No verified backup. Without one you cannot restore this key. Type its exact name to delete.
+</value><comment>Перевод требует вычитки</comment></data>
+<data name="of" xml:space="preserve"><value> of </value><comment>Перевод требует вычитки</comment></data>
+<data name="off" xml:space="preserve"><value>off</value><comment>Перевод требует вычитки</comment></data>
+<data name="off_2" xml:space="preserve"><value>○ off</value><comment>Перевод требует вычитки</comment></data>
+<data name="Offer_to_clients" xml:space="preserve"><value>Offer to clients</value><comment>Перевод требует вычитки</comment></data>
+<data name="OK" xml:space="preserve"><value>OK</value><comment>Перевод требует вычитки</comment></data>
+<data name="Only_the_agent_entry_will_be_removed" xml:space="preserve"><value>Only the agent entry will be removed.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Open_file" xml:space="preserve"><value>Open file</value><comment>Перевод требует вычитки</comment></data>
+<data name="OpenSSH_passphrase" xml:space="preserve"><value>OpenSSH passphrase</value><comment>Перевод требует вычитки</comment></data>
+<data name="Operation_failed" xml:space="preserve"><value>Operation failed</value><comment>Перевод требует вычитки</comment></data>
+<data name="Pause_agent" xml:space="preserve"><value>Ⅱ  Pause agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Pause_agent_2" xml:space="preserve"><value>Pause agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Paused" xml:space="preserve"><value>Paused</value><comment>Перевод требует вычитки</comment></data>
+<data name="Paused_2" xml:space="preserve"><value>Paused</value><comment>Перевод требует вычитки</comment></data>
+<data name="Per_signature" xml:space="preserve"><value>Per signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_accepted" xml:space="preserve"><value>PIN accepted</value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_attempts_left" xml:space="preserve"><value>PIN attempts left: </value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_entry" xml:space="preserve"><value>PIN entry</value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_locked" xml:space="preserve"><value>PIN locked</value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_must_contain_6_8_bytes" xml:space="preserve"><value>PIN must contain 6–8 bytes</value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_required" xml:space="preserve"><value>PIN required</value><comment>Перевод требует вычитки</comment></data>
+<data name="PIN_required_2" xml:space="preserve"><value>PIN required</value><comment>Перевод требует вычитки</comment></data>
+<data name="Pipe_client" xml:space="preserve"><value>Pipe client · </value><comment>Перевод требует вычитки</comment></data>
+<data name="PIV_session_open" xml:space="preserve"><value>PIV session open</value><comment>Перевод требует вычитки</comment></data>
+<data name="Public_key_pub" xml:space="preserve"><value>Public key (.pub)</value><comment>Перевод требует вычитки</comment></data>
+<data name="RDP_disconnected" xml:space="preserve"><value>RDP disconnected</value><comment>Перевод требует вычитки</comment></data>
+<data name="Remaining" xml:space="preserve"><value>Remaining </value><comment>Перевод требует вычитки</comment></data>
+<data name="Request_denied_Waiting_for_the_provider_to_finis" xml:space="preserve"><value>Request denied. Waiting for the provider to finish.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Request_limit_exceeded" xml:space="preserve"><value>Request limit exceeded</value><comment>Перевод требует вычитки</comment></data>
+<data name="Request_limit_reached" xml:space="preserve"><value>Request limit reached</value><comment>Перевод требует вычитки</comment></data>
+<data name="Requested_by" xml:space="preserve"><value>Requested by</value><comment>Перевод требует вычитки</comment></data>
+<data name="Requires_a_YubiKey_Smart_card_changes_also_lock_" xml:space="preserve"><value>Requires a YubiKey. Smart card changes also lock this key.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Result" xml:space="preserve"><value>Result</value><comment>Перевод требует вычитки</comment></data>
+<data name="Resume" xml:space="preserve"><value>Resume</value><comment>Перевод требует вычитки</comment></data>
+<data name="Resume_agent" xml:space="preserve"><value>▷  Resume agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Resume_agent_2" xml:space="preserve"><value>Resume agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Resumed" xml:space="preserve"><value>Resumed</value><comment>Перевод требует вычитки</comment></data>
+<data name="Retry" xml:space="preserve"><value>Retry</value><comment>Перевод требует вычитки</comment></data>
+<data name="s" xml:space="preserve"><value> s</value><comment>Перевод требует вычитки</comment></data>
+<data name="s_2" xml:space="preserve"><value> s</value><comment>Перевод требует вычитки</comment></data>
+<data name="Save" xml:space="preserve"><value>Save</value><comment>Перевод требует вычитки</comment></data>
+<data name="Screen_locked" xml:space="preserve"><value>Screen locked</value><comment>Перевод требует вычитки</comment></data>
+<data name="Search" xml:space="preserve"><value>Search  </value><comment>Перевод требует вычитки</comment></data>
+<data name="Search_2" xml:space="preserve"><value>Search</value><comment>Перевод требует вычитки</comment></data>
+<data name="Search_all_columns" xml:space="preserve"><value>Search all columns</value><comment>Перевод требует вычитки</comment></data>
+<data name="Search_all_columns_Set_0_for_memory_only_Up_to_1" xml:space="preserve"><value>Search all columns. Set 0 for memory only. Up to 150 events shown. Export includes all matches.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Search_by_name" xml:space="preserve"><value>Search by name</value><comment>Перевод требует вычитки</comment></data>
+<data name="Security" xml:space="preserve"><value>Security</value><comment>Перевод требует вычитки</comment></data>
+<data name="Server_details_are_not_provided_to_the_agent" xml:space="preserve"><value>Server details are not provided to the agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="Session_changed" xml:space="preserve"><value>Session changed</value><comment>Перевод требует вычитки</comment></data>
+<data name="Session_changed_2" xml:space="preserve"><value>Session changed</value><comment>Перевод требует вычитки</comment></data>
+<data name="Settings" xml:space="preserve"><value>Settings</value><comment>Перевод требует вычитки</comment></data>
+<data name="Settings_saved" xml:space="preserve"><value>Settings saved</value><comment>Перевод требует вычитки</comment></data>
+<data name="SHA256_fingerprint" xml:space="preserve"><value>SHA256 fingerprint</value><comment>Перевод требует вычитки</comment></data>
+<data name="Sign" xml:space="preserve"><value>Sign</value><comment>Перевод требует вычитки</comment></data>
+<data name="Sign_SSH_login" xml:space="preserve"><value>Sign SSH login?</value><comment>Перевод требует вычитки</comment></data>
+<data name="Signature_created" xml:space="preserve"><value>Signature created</value><comment>Перевод требует вычитки</comment></data>
+<data name="Signed_out" xml:space="preserve"><value>Signed out</value><comment>Перевод требует вычитки</comment></data>
+<data name="Smart_card" xml:space="preserve"><value>Smart card</value><comment>Перевод требует вычитки</comment></data>
+<data name="Smart_card_PIN" xml:space="preserve"><value>Smart card PIN</value><comment>Перевод требует вычитки</comment></data>
+<data name="SSH_keys" xml:space="preserve"><value>SSH keys</value><comment>Перевод требует вычитки</comment></data>
+<data name="SSH_request_denied_No_signature_created_Reconnec" xml:space="preserve"><value>SSH request denied. No signature created. Reconnect after unlocking.</value><comment>Перевод требует вычитки</comment></data>
+<data name="SSH_signature" xml:space="preserve"><value>SSH signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="SSH_signature_request" xml:space="preserve"><value>SSH signature request</value><comment>Перевод требует вычитки</comment></data>
+<data name="Started" xml:space="preserve"><value>Started</value><comment>Перевод требует вычитки</comment></data>
+<data name="State" xml:space="preserve"><value>State</value><comment>Перевод требует вычитки</comment></data>
+<data name="Storage" xml:space="preserve"><value>Storage</value><comment>Перевод требует вычитки</comment></data>
+<data name="Storage_and_access" xml:space="preserve"><value>Storage and access</value><comment>Перевод требует вычитки</comment></data>
+<data name="Symbol" xml:space="preserve"><value>”?</value><comment>Перевод требует вычитки</comment></data>
+<data name="The_cache_survives_Windows_lock_Manual_lock_and_" xml:space="preserve"><value>Windows lock keeps access until exit unless this key is set to Always.</value><comment>Перевод требует вычитки</comment></data>
+<data name="The_protected_copy_will_be_deleted" xml:space="preserve"><value>The protected copy will be deleted · </value><comment>Перевод требует вычитки</comment></data>
+<data name="This_cannot_be_undone" xml:space="preserve"><value>This cannot be undone.</value><comment>Перевод требует вычитки</comment></data>
+<data name="This_key_will_be_removed_from_memory" xml:space="preserve"><value>This key will be removed from memory.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Timed_out" xml:space="preserve"><value>Timed out</value><comment>Перевод требует вычитки</comment></data>
+<data name="Touch_the_gold_contact_on" xml:space="preserve"><value>Touch the gold contact on </value><comment>Перевод требует вычитки</comment></data>
+<data name="Touch_your_YubiKey" xml:space="preserve"><value>Touch your YubiKey</value><comment>Перевод требует вычитки</comment></data>
+<data name="unavailable" xml:space="preserve"><value>unavailable</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unavailable_keys" xml:space="preserve"><value>Unavailable keys: </value><comment>Перевод требует вычитки</comment></data>
+<data name="Unblock_the_PIN_with_your_PUK_in_YubiKey_Manager" xml:space="preserve"><value>Unblock the PIN with your PUK in YubiKey Manager. Other devices are unaffected.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unknown_pipe_client" xml:space="preserve"><value>Unknown pipe client.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unknown_program_Pageant_provides_no_reliable_cli" xml:space="preserve"><value>Unknown program. Pageant provides no reliable client identity.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unknown_source_Sign_only_if_you_started_this_con" xml:space="preserve"><value>Unknown source. Sign only if you started this connection in MobaXterm or PuTTY.</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unlock" xml:space="preserve"><value>Unlock</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unlock_duration" xml:space="preserve"><value>Unlock duration</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unlock_key" xml:space="preserve"><value>Unlock key</value><comment>Перевод требует вычитки</comment></data>
+<data name="Unlocked" xml:space="preserve"><value>Unlocked</value><comment>Перевод требует вычитки</comment></data>
+<data name="Until" xml:space="preserve"><value>Until </value><comment>Перевод требует вычитки</comment></data>
+<data name="Until_exit" xml:space="preserve"><value>Until exit</value><comment>Перевод требует вычитки</comment></data>
+<data name="Until_PIV_logout" xml:space="preserve"><value>Until PIV logout</value><comment>Перевод требует вычитки</comment></data>
+<data name="Until_removal" xml:space="preserve"><value>Until removal</value><comment>Перевод требует вычитки</comment></data>
+<data name="Until_Windows_locks" xml:space="preserve"><value>Until Windows locks</value><comment>Перевод требует вычитки</comment></data>
+<data name="User" xml:space="preserve"><value>User · </value><comment>Перевод требует вычитки</comment></data>
+<data name="User_request" xml:space="preserve"><value>User request</value><comment>Перевод требует вычитки</comment></data>
+<data name="What_happens_next" xml:space="preserve"><value>What happens next</value><comment>Перевод требует вычитки</comment></data>
+<data name="YubiKey_PIN_locked" xml:space="preserve"><value>YubiKey PIN locked</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_24_hours" xml:space="preserve"><value>24 hours</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_30_days" xml:space="preserve"><value>30 days</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_7_days" xml:space="preserve"><value>7 days</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_90_days" xml:space="preserve"><value>90 days</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Adjusts_text_and_controls_in_the_main_window" xml:space="preserve"><value>Adjusts text and controls in the main window.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_All" xml:space="preserve"><value>All</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_All_applications_allowed" xml:space="preserve"><value>All applications allowed</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_All_time" xml:space="preserve"><value>All time</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Allowed_applications" xml:space="preserve"><value>Allowed applications</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Always" xml:space="preserve"><value>Always</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Applications" xml:space="preserve"><value>Applications</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Applied" xml:space="preserve"><value>Applied</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Apply" xml:space="preserve"><value>Apply</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Apply_pipe" xml:space="preserve"><value>Apply pipe</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Ask_for_PIN_on_insertion" xml:space="preserve"><value>Ask for PIN on insertion</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Ask_Windows_to_exclude_prompts_from_screen_captu" xml:space="preserve"><value>Ask Windows to exclude prompts from screen capture where supported.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Automatic_recovery" xml:space="preserve"><value>Automatic recovery</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Automatically_restore_endpoints" xml:space="preserve"><value>Automatically restore endpoints</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Both_channels_blocked_for_this_key" xml:space="preserve"><value>Both channels blocked for this key.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Cancel" xml:space="preserve"><value>Cancel</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Card_change" xml:space="preserve"><value>Card change</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Certificate_slots_9A_9C_9D_9E_and_82_95_Attestat" xml:space="preserve"><value>Certificate slots 9A, 9C, 9D, 9E and 82–95. Attestation is hidden.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Change" xml:space="preserve"><value>Change…</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Check_EXE_paths" xml:space="preserve"><value>Check EXE paths.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Check_the_key_name" xml:space="preserve"><value>Check the key name.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Choose_EXE" xml:space="preserve"><value>Choose EXE…</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Clear" xml:space="preserve"><value>Clear…</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Clear_cached_files_on_remote_desktop_disconnect_" xml:space="preserve"><value>Clear cached files on remote desktop disconnect except those set to Until exit.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Clear_cached_files_on_screen_lock_except_those_s" xml:space="preserve"><value>Clear cached files on screen lock except those set to Until exit.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Clear_cached_keys_before_sleep_except_those_set_" xml:space="preserve"><value>Clear cached keys before sleep except those set to Until exit.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Close_to_tray" xml:space="preserve"><value>Close to tray</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Close_unanswered_PIN_and_password_prompts" xml:space="preserve"><value>Close unanswered PIN and password prompts.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Concurrent_signing_requests_are_rejected" xml:space="preserve"><value>Concurrent signing requests are rejected.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Confirm_each_signature" xml:space="preserve"><value>Confirm each signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Confirm_every_signature" xml:space="preserve"><value>Confirm every signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Confirmation_seconds" xml:space="preserve"><value>Confirmation, seconds</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Copied" xml:space="preserve"><value>Copied</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Copy_SSH_AUTH_SOCK" xml:space="preserve"><value>Copy SSH_AUTH_SOCK</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Dark" xml:space="preserve"><value>Dark</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_days" xml:space="preserve"><value> days</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Decline_unanswered_signature_requests_after_this" xml:space="preserve"><value>Decline unanswered signature requests after this interval.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Delete" xml:space="preserve"><value>Delete…</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Denied" xml:space="preserve"><value>Denied</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Detect_insertion" xml:space="preserve"><value>Detect insertion</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Discard" xml:space="preserve"><value>Discard</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Discover_PIV_keys_when_a_card_is_inserted" xml:space="preserve"><value>Discover PIV keys when a card is inserted.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Display_name" xml:space="preserve"><value>Display name</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Effective_access" xml:space="preserve"><value>Effective access</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Error" xml:space="preserve"><value>⚠ Error</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Error_2" xml:space="preserve"><value>Error</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Errors" xml:space="preserve"><value>Errors</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Events_disappear_on_exit" xml:space="preserve"><value>Events disappear on exit</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Export_CSV" xml:space="preserve"><value>Export CSV…</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_For_clients_configured_to_use_external_Pageant" xml:space="preserve"><value>For clients configured to use external Pageant.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_global" xml:space="preserve"><value> · global</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Global_manual_lock" xml:space="preserve"><value>Global · manual lock</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_idle" xml:space="preserve"><value>, idle </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Idle_minutes_0_disables" xml:space="preserve"><value>Idle minutes · 0 disables</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Incorrect_YubiKey_PIN" xml:space="preserve"><value>Incorrect YubiKey PIN</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Inherit" xml:space="preserve"><value>Inherit</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Interface_language" xml:space="preserve"><value>Interface language</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Invalid_pipe_name" xml:space="preserve"><value>Invalid pipe name</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Keep_serving_SSH_clients_when_the_window_closes" xml:space="preserve"><value>Keep serving SSH clients when the window closes.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Key" xml:space="preserve"><value>Key · </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_key_2" xml:space="preserve"><value> · key</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Key_client_text" xml:space="preserve"><value>Key, client, text</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Key_confirm_each_signature" xml:space="preserve"><value>Key · confirm each signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Key_locked" xml:space="preserve"><value>Key locked</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Keys_locked" xml:space="preserve"><value>Keys locked</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Language_for_agent_menus_and_prompts" xml:space="preserve"><value>Language for agent menus and prompts.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Last_failed_connection" xml:space="preserve"><value>Last failed connection · </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Light" xml:space="preserve"><value>Light</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Limit_signing_requests_across_all_clients" xml:space="preserve"><value>Limit signing requests across all clients.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Listening" xml:space="preserve"><value>● Listening</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock" xml:space="preserve"><value>Lock</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_all_keys_after_this_period_without_signing" xml:space="preserve"><value>Lock all keys after this period without signing.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_all_keys_when_a_card_is_inserted_or_removed" xml:space="preserve"><value>Lock all keys when a card is inserted or removed.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_all_on_card_changes" xml:space="preserve"><value>Lock all on card changes</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_on_card_change" xml:space="preserve"><value>Lock on card change</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_on_sleep" xml:space="preserve"><value>Lock on sleep</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_this_key" xml:space="preserve"><value>Lock this key</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Lock_with_Windows" xml:space="preserve"><value>Lock with Windows</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Memory_only" xml:space="preserve"><value>Memory only</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_min" xml:space="preserve"><value> min</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Never" xml:space="preserve"><value>Never</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_no" xml:space="preserve"><value>no</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_no_2" xml:space="preserve"><value> (no)</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_No_devices" xml:space="preserve"><value>No devices</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_No_matches" xml:space="preserve"><value>No matches</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_no_valid_signature" xml:space="preserve"><value>no valid signature</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Off" xml:space="preserve"><value>○ Off</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Older_records_on_disk_will_be_deleted" xml:space="preserve"><value>Older records on disk will be deleted.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_One_absolute_EXE_path_per_line_Empty_allows_all_" xml:space="preserve"><value>One absolute EXE path per line. Empty allows all apps. A list restricts access to OpenSSH pipe client paths.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Open_a_PIV_session_on_insertion_before_the_first" xml:space="preserve"><value>Open a PIV session on insertion before the first SSH request.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_OpenSSH_only" xml:space="preserve"><value>OpenSSH only</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_OpenSSH_pipe_name_changed" xml:space="preserve"><value>OpenSSH pipe name changed.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Other_clients_will_lose_access_to_the_system_age" xml:space="preserve"><value>Other clients will lose access to the system agent. Administrator rights are required.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_outside_system_folders" xml:space="preserve"><value> · outside system folders</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_override" xml:space="preserve"><value>override</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Pageant_does_not_identify_the_calling_applicatio" xml:space="preserve"><value>Pageant does not identify the calling application.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Pageant_unavailable_The_EXE_list_applies_only_to" xml:space="preserve"><value>Pageant unavailable. The EXE list applies only to OpenSSH. MobaXterm and PuTTY cannot get this key via Pageant.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Path_to_libykcs11_dll_Changes_take_effect_after_" xml:space="preserve"><value>Path to libykcs11.dll. Changes take effect after restart.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Path_verified_Restart_the_agent" xml:space="preserve"><value>Path verified. Restart the agent.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PIN_and_password_seconds" xml:space="preserve"><value>PIN and password, seconds</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PIN_and_touch_unknown" xml:space="preserve"><value>PIN and touch unknown</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PIN_on_every_use" xml:space="preserve"><value>PIN on every use.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PIN_on_first_use_in_a_session" xml:space="preserve"><value>PIN on first use in a session.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PINs_passwords_and_signing_data_are_never_logged" xml:space="preserve"><value>PINs, passwords and signing data are never logged.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Pipe_name" xml:space="preserve"><value>Pipe name</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Pipe_unavailable_Owner_not_verified" xml:space="preserve"><value>Pipe unavailable. Owner not verified.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PIV_is_reset_on_lock_sleep_and_card_changes" xml:space="preserve"><value>PIV is reset on lock, sleep and card changes.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_PIV_PIN_error" xml:space="preserve"><value>PIV PIN error</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Press_to_apply_Range" xml:space="preserve"><value>Press ✓ to apply. Range </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_RDP_disconnect" xml:space="preserve"><value>RDP disconnect</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Refresh" xml:space="preserve"><value>Refresh</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Requests_per_minute_0_unlimited" xml:space="preserve"><value>Requests per minute · 0 unlimited</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Reset_filters" xml:space="preserve"><value>Reset filters</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Restricted" xml:space="preserve"><value>Restricted</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Result_code" xml:space="preserve"><value>Result code</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Retention" xml:space="preserve"><value>Retention  </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Retry_unavailable_endpoints_every_20_seconds" xml:space="preserve"><value>Retry unavailable endpoints every 20 seconds.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Retry_unavailable_endpoints_every_20_seconds_2" xml:space="preserve"><value>Retry unavailable endpoints every 20 seconds.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Running" xml:space="preserve"><value>Running</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Running_2" xml:space="preserve"><value>Running</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Save" xml:space="preserve"><value>Save</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Save_changes" xml:space="preserve"><value>Save changes?</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Save_pipe" xml:space="preserve"><value>Save pipe</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Saved_pipe_command_copied" xml:space="preserve"><value>Saved pipe command copied</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Scale" xml:space="preserve"><value>Scale</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Screen_capture_protection_for_prompts" xml:space="preserve"><value>Screen capture protection for prompts</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Shorten_retention" xml:space="preserve"><value>Shorten retention?</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Show" xml:space="preserve"><value>Show</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Show_connection_and_signing_error_notifications" xml:space="preserve"><value>Show connection and signing error notifications.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Show_more" xml:space="preserve"><value>Show more</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Showing_0_of_1" xml:space="preserve"><value>Showing {0} of {1}</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Signature_cancelled_or_card_session_changed" xml:space="preserve"><value>Signature cancelled or card session changed.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_signature_verified" xml:space="preserve"><value> · signature verified</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Sleep" xml:space="preserve"><value>Sleep</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Sleep_2" xml:space="preserve"><value>Sleep</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_ssh_and_ssh_add_use_this_pipe_to_reach_YubiPivAg" xml:space="preserve"><value>ssh and ssh-add use this pipe to reach YubiPivAgent.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Start_minimized" xml:space="preserve"><value>Start minimized</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Start_with_just_the_tray_icon" xml:space="preserve"><value>Start with just the tray icon.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Start_with_Windows" xml:space="preserve"><value>Start with Windows</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Starts_the_agent_when_you_sign_in" xml:space="preserve"><value>Starts the agent when you sign in.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stay" xml:space="preserve"><value>Stay</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stop" xml:space="preserve"><value>Stop</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stop_not_confirmed" xml:space="preserve"><value>Stop not confirmed</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stop_service" xml:space="preserve"><value>Stop service…</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stop_ssh_agent_service" xml:space="preserve"><value>Stop ssh-agent service?</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stopped" xml:space="preserve"><value>Stopped</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Stopped_no_conflict" xml:space="preserve"><value>Stopped · no conflict</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Storage_and_duration" xml:space="preserve"><value>Storage and duration</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Storage_and_duration_2" xml:space="preserve"><value>Storage and duration</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_System" xml:space="preserve"><value>System</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_System_follows_the_Windows_app_theme" xml:space="preserve"><value>System follows the Windows app theme.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_The_agent_sees_the_pipe_client_The_remote_server" xml:space="preserve"><value>The agent sees the pipe client. The remote server is not provided.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_The_default_is_openssh_ssh_agent_For_custom_name" xml:space="preserve"><value>The default is openssh-ssh-agent. For custom names set SSH_AUTH_SOCK in your shell.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_The_ssh_agent_service_PID_1_owns_0_OpenSSH_reque" xml:space="preserve"><value>The ssh-agent service (PID {1}) owns {0}. OpenSSH requests cannot reach this agent.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Theme" xml:space="preserve"><value>Theme</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_This_key_s_Windows_lock_rules_apply" xml:space="preserve"><value>This key’s Windows lock rules apply.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_This_separate_OpenSSH_service_may_occupy_the_def" xml:space="preserve"><value>This separate OpenSSH service may occupy the default pipe. Choose another pipe or stop the service in Windows.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Timeout" xml:space="preserve"><value>Timeout</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Token" xml:space="preserve"><value>Token · </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Unavailable" xml:space="preserve"><value>Unavailable</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_unavailable_2" xml:space="preserve"><value>unavailable</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Unknown_application" xml:space="preserve"><value>Unknown application</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Unlock_again_after_the_selected_interval" xml:space="preserve"><value>Unlock again after the selected interval.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Unsaved_changes" xml:space="preserve"><value>Unsaved changes: </value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_unverified" xml:space="preserve"><value>unverified</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Update_draft" xml:space="preserve"><value>Update draft</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Use_a_pipe_name_without_spaces_or_a_prefix" xml:space="preserve"><value>Use a pipe name without spaces or a prefix.</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Windows_lock" xml:space="preserve"><value>Windows lock</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Windows_notifications" xml:space="preserve"><value>Windows notifications</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Windows_service_ssh_agent" xml:space="preserve"><value>Windows service · ssh-agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Windows_system_service_ssh_agent" xml:space="preserve"><value>Windows system service · ssh-agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_Wrong_PIN" xml:space="preserve"><value>Wrong PIN</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_yes" xml:space="preserve"><value>yes</value><comment>Перевод требует вычитки</comment></data>
+<data name="V21_yes_2" xml:space="preserve"><value> (yes)</value><comment>Перевод требует вычитки</comment></data>
+<data name="ServiceHelp" xml:space="preserve"><value>The system agent can claim the default OpenSSH pipe.</value><comment>Перевод требует вычитки</comment></data>
+<data name="AgentListening" xml:space="preserve"><value>YubiPivAgent is listening on the selected pipe. Stopping the service is optional.</value><comment>Перевод требует вычитки</comment></data>
+<data name="ChannelPending" xml:space="preserve"><value>The pipe name has not been applied yet. Switches take effect immediately.</value><comment>Перевод требует вычитки</comment></data>
+<data name="LogTime" xml:space="preserve"><value>Time</value><comment>Перевод требует вычитки</comment></data>
+<data name="LogClient" xml:space="preserve"><value>Client and channel</value><comment>Перевод требует вычитки</comment></data>
+<data name="LogToday" xml:space="preserve"><value>Today</value><comment>Перевод требует вычитки</comment></data>
+<data name="DismissFailure" xml:space="preserve"><value>Dismiss this notification. The event stays in the log.</value><comment>Перевод требует вычитки</comment></data>
+<data name="CopyHash" xml:space="preserve"><value>Copy SHA256 fingerprint</value><comment>Перевод требует вычитки</comment></data>
+<data name="CopyPublic" xml:space="preserve"><value>Copy public key</value><comment>Перевод требует вычитки</comment></data>
+<data name="PublicLabel" xml:space="preserve"><value>Public key</value><comment>Перевод требует вычитки</comment></data>
+<data name="BrowseDll" xml:space="preserve"><value>Choose file…</value><comment>Перевод требует вычитки</comment></data>
+<data name="SavePipe" xml:space="preserve"><value>Save pipe name</value><comment>Перевод требует вычитки</comment></data>
+<data name="SlotPolicy" xml:space="preserve"><value>Slot policy: </value><comment>Перевод требует вычитки</comment></data>
+<data name="PolicyMissing" xml:space="preserve"><value>unavailable</value><comment>Перевод требует вычитки</comment></data>
+<data name="AddToAgent" xml:space="preserve"><value>Add key to agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="RemoveFromAgent" xml:space="preserve"><value>Remove key from agent</value><comment>Перевод требует вычитки</comment></data>
+<data name="ForgetDisconnected" xml:space="preserve"><value>Remove from list</value><comment>Перевод требует вычитки</comment></data></root>
